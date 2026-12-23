@@ -1,0 +1,37 @@
+{
+  "name": "ckeditor5-plandalf",
+  "version": "1.0.0",
+  "type": "module",
+  "author": "Plandalf",
+  "license": "GPL-2.0-or-later",
+  "description": "Buy buttons, inline Checkouts and Deadline timers for CKEditor 5",
+  "repository": "github:plandalf/ckeditor5-plandalf",
+  "keywords": [
+    "ckeditor5",
+    "ckeditor",
+    "plugin",
+    "plandalf"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./server": "./server.js",
+    "./settings": "./shop.mjs"
+  },
+  "files": [
+    "index.js",
+    "server.js",
+    "shared.js",
+    "shop.mjs",
+    "logo.png",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "bash check.sh"
+  },
+  "peerDependencies": {
+    "ckeditor5": "^49.3.2"
+  },
+  "dependencies": {
+    "parse5": "^7.3.0"
+  }
+}
